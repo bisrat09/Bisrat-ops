@@ -34,6 +34,7 @@ Retired: Telegram James (2026-04-20), Hermes, Milo (2026-04-21), Telegram Bridge
 
 ## Strategy Log — most recent first
 
+2026-11-27 — Reel #58 Jensen Returns posted IG/FB/TT/YT (follow-up to #57: Huang reinstated 11-23, Trump "I convinced them", Warren "still owe Congress answers"), 60.9s 1.25x, no music — first reel since 11-13, famous-faces lane, first sequel test; 48h pull due 11-29
 2026-11-13 — Jev now decides story scoring (Phase 2 switch, Bisrat's yes); Haiku only writes hooks for passers. AI-story gate and a semantic already-posted gate are on, so pending-research and the daily carousel only surface AI stories we have not posted — shadow report: Haiku passed 25% and half of those were not AI stories, Jev with the gate passes 8% (about 8 a day)
 2026-11-13 — YouTube Analytics API connected (read-only, Habesha AI channel on habeshaaicontent@gmail.com). App is in Testing so the token needs re-auth weekly until Google lets us publish it — closes the manual Studio export gap
 
