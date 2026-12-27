@@ -432,3 +432,4 @@ Iterated on EveryCure/Fajgenbaum reel through three visual versions — Bisrat's
 [2026-11-18] — Fitlog body fat goal card confirmed working on Bisrat's phone (build 22); progress bar fix committed, ships with the next build — device test surfaced an empty bar at the starting reading
 
 [2026-12-27] — Reel #59 (AI called the UK's restaurant of the year) confirmed posted IG/FB/TT/YT on 2026-12-01; 26-day numbers TT 161, FB 149, IG 70, YouTube unknown (token expired) — weakest of the last three reels, Muse sequel did not repeat the Jensen sequel lift
+[2026-12-27] — Fitlog build 23 live on TestFlight (90-day expiry rebuild, next expiry ~2027-03-27); Apple requires the iOS 27 SDK from April 2027, so the next rebuild needs a toolchain upgrade — routine rebuild; upload first blocked by an expired Apple agreement, Bisrat accepted it
