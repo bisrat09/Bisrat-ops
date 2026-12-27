@@ -424,3 +424,4 @@ Iterated on EveryCure/Fajgenbaum reel through three visual versions — Bisrat's
 [2026-11-18] — Music legends carousel built and in Drive (HabeshaAI/drafts/carousel-2026-11-18-music-legends-ai), not posted, waiting on Bisrat. Copy differs from Mika's draft: "rights holders" not "estate", "almost word for word", "Some fans", Suno quote trimmed to the verbatim part — fact check against The Next Web and Consequence; Rolling Stone and NME could not be read
 [2026-11-18] — Fitlog body fat goal card confirmed working on Bisrat's phone (build 22); progress bar fix committed, ships with the next build — device test surfaced an empty bar at the starting reading
 
+[2026-12-27] — Reel #59 (AI called the UK's restaurant of the year) confirmed posted IG/FB/TT/YT on 2026-12-01; 26-day numbers TT 161, FB 149, IG 70, YouTube unknown (token expired) — weakest of the last three reels, Muse sequel did not repeat the Jensen sequel lift
