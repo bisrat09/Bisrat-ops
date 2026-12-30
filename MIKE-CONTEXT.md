@@ -34,6 +34,12 @@ Retired: Telegram James (2026-04-20), Hermes, Milo (2026-04-21), Telegram Bridge
 
 ## Strategy Log — most recent first
 
+2026-12-29 — [AUTO-LOGGED — needs James's strategic note] Timothée Chalamet Went Off Script on Live TV. It Wasn't a Joke
+  Slug: 2026-12-29-chalamet-guardrails
+  Posted to: instagram, facebook, tiktok, youtube_shorts
+  Build notes from tracker: Reel #60. Timothée Chalamet asked for AI guardrails during SNL goodnights 2026-12-19 (fourth time hosting, Momoa and Taylor-Joy on stage). Schumer on X: 'Chalamet is 100% correct'; Warren: 'I agree with Timothée Chalamet. We need to rein in AI.' Sources: TechCrunch 2026-12-20, NBC Insider 2026-12-21. Bisrat's script and 6 slides (1080x1440, blur-fill), PiP head-box 800,20,260,364, 57.2s at 1.25x, NO music. Sync PASS, coverage 0.923. Known: narration scene 2 sounds like 'first time' (was fourth); 'NBC bleeped it' unconfirmed; slide 5 calls Schumer Senate Majority Leader (incoming). Lane: famous faces. YT title: Timothée Chalamet asks for AI guardrails on SNL. Chuck Schumer: "100% correct". Posted IG/FB/TT/YT by Bisrat.
+  Engagement: not yet pulled.
+
 2026-12-01 — Engagement for #58 Jensen Returns: FB 363v/9L/2C (best FB engagement in months), TT 257, IG 138, YT 1. #57: FB 234, TT 241, IG 178, YT 62 — sequel beat the original on FB and TT
 2026-12-01 — Working theory for the YouTube collapse: Shorts uploaded with the date as the title get 1 to 7 views (#58: 1), real title at upload gets 62 (#57); retitling later did not rescue the November ones. Title and description must go in at upload — n=2, re-pull 12-04
 2026-12-01 — Reel #59 built: "An AI called the UK's restaurant of the year" (Guardian 11-28, Meta Muse UK launch), waiting on Bisrat to post — Bisrat's pick after rejecting the 5 queued stories; famous-faces lane (Zuckerberg), sequel to Muse #46
